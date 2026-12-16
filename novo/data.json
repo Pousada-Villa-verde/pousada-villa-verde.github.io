@@ -1,0 +1,645 @@
+{
+  "meta": {
+    "titulo": "Pousada Villa Verde · Serra do Cipó",
+    "descricao": "Conheça as acomodações e a estrutura da Pousada Villa Verde, na Serra do Cipó.",
+    "corTema": "#2F4D3A",
+    "url": "https://pousada-villa-verde.github.io/novo/"
+  },
+  "tema": {
+    "primaria": "#3D6149",
+    "destaque": "#9C7440",
+    "secundaria": "#2F4D3A",
+    "titulos": "#3D6149",
+    "fundo": "#F1F0E8",
+    "areia": "#E2E8DF",
+    "texto": "#2C3B31",
+    "fonteTitulo": "DM Serif Display",
+    "fonteTexto": "Manrope"
+  },
+  "pousada": {
+    "nome": "Pousada Villa Verde",
+    "regiao": "Serra do Cipó",
+    "logo": "../img/logo.png",
+    "endereco": "Rua das Castanheiras, 41 — Serra do Cipó/MG · CEP 35847-000",
+    "whatsapp": "",
+    "whatsappMensagem": "Olá! Vi o site da Pousada Villa Verde e gostaria de mais informações.",
+    "instagram": "https://www.instagram.com/pousadavillaverde/",
+    "regrasUrl": "../regrasnovas/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pousada+Villa+Verde+Rua+das+Castanheiras+41+Serra+do+Cip%C3%B3+MG"
+  },
+  "hero": {
+    "imagem": "../img/sobre/capa.webp",
+    "imagemMobile": "../img/capa-mobile-2.webp",
+    "alt": "Pousada Villa Verde, Serra do Cipó",
+    "frase": "Sombra de árvore, rede na varanda e tempo de sobra."
+  },
+  "sobre": {
+    "eyebrow": "Conheça a Villa Verde",
+    "titulo": "Uma pousada entre as árvores da Serra do Cipó.",
+    "textos": [
+      "Casas coloridas, jardim e piscinas no meio do verde, para descansar depois de um dia de cachoeira.",
+      "Na área de lazer, há piscina aquecida, sauna, academia, salão de jogos e espaço kids."
+    ],
+    "fotos": [
+      {
+        "src": "../img/sobre/sobre-01.webp",
+        "alt": "Pousada Villa Verde, foto 1"
+      },
+      {
+        "src": "../img/sobre/sobre-02.webp",
+        "alt": "Pousada Villa Verde, foto 2"
+      },
+      {
+        "src": "../img/sobre/sobre-03.webp",
+        "alt": "Pousada Villa Verde, foto 3"
+      },
+      {
+        "src": "../img/sobre/sobre-04.webp",
+        "alt": "Pousada Villa Verde, foto 4"
+      }
+    ]
+  },
+  "acomodacoes": {
+    "eyebrow": "Acomodações",
+    "titulo": "Escolha o seu quarto.",
+    "itens": [
+      {
+        "id": "economico-duplo",
+        "nome": "Econômico Duplo",
+        "chamada": "",
+        "capacidade": 2,
+        "camas": "Cama de casal",
+        "caracteristicas": [
+          "Varanda",
+          "Banheiro com granito"
+        ],
+        "disponivel": [
+          {
+            "icone": "wifi",
+            "texto": "Wi-Fi"
+          },
+          {
+            "icone": "tv",
+            "texto": "TV com canais abertos"
+          },
+          {
+            "icone": "frigobar",
+            "texto": "Frigobar"
+          },
+          {
+            "icone": "check",
+            "texto": "Ventilador"
+          },
+          {
+            "icone": "chuveiro",
+            "texto": "Chuveiro a gás / elétrico"
+          },
+          {
+            "icone": "cama",
+            "texto": "Cama box"
+          }
+        ],
+        "informacoes": [
+          "Check-in a partir das 14:00 e check-out até as 12:00."
+        ],
+        "fotos": [
+          {
+            "src": "../img/quartos/chale-pequeno-1.webp",
+            "mini": "../img/quartos/chale-pequeno-1.m.webp",
+            "alt": "Econômico Duplo: cama"
+          },
+          {
+            "src": "../img/quartos/standard-1-1.webp",
+            "mini": "../img/quartos/standard-1-1.m.webp",
+            "alt": "Econômico Duplo: quarto"
+          },
+          {
+            "src": "../img/quartos/chale-pequeno-2.webp",
+            "mini": "../img/quartos/chale-pequeno-2.m.webp",
+            "alt": "Econômico Duplo: varanda"
+          },
+          {
+            "src": "../img/quartos/chale-pequeno-3.webp",
+            "mini": "../img/quartos/chale-pequeno-3.m.webp",
+            "alt": "Econômico Duplo: TV, cômoda e frigobar"
+          },
+          {
+            "src": "../img/quartos/chale-pequeno-4.webp",
+            "mini": "../img/quartos/chale-pequeno-4.m.webp",
+            "alt": "Econômico Duplo: banheiro"
+          },
+          {
+            "src": "../img/quartos/standard-1-2.webp",
+            "mini": "../img/quartos/standard-1-2.m.webp",
+            "alt": "Econômico Duplo: varanda"
+          },
+          {
+            "src": "../img/quartos/standard-1-3.webp",
+            "mini": "../img/quartos/standard-1-3.m.webp",
+            "alt": "Econômico Duplo: banheiro"
+          }
+        ]
+      },
+      {
+        "id": "economico-triplo-quadruplo",
+        "nome": "Econômico Triplo e Quádruplo",
+        "chamada": "",
+        "capacidade": 4,
+        "camas": "Cama de casal + 1 ou 2 de solteiro",
+        "caracteristicas": [
+          "Térreo",
+          "Varanda com rede e mesa"
+        ],
+        "disponivel": [
+          {
+            "icone": "wifi",
+            "texto": "Wi-Fi"
+          },
+          {
+            "icone": "frigobar",
+            "texto": "Frigobar"
+          },
+          {
+            "icone": "check",
+            "texto": "Ventilador"
+          },
+          {
+            "icone": "chuveiro",
+            "texto": "Chuveiro"
+          }
+        ],
+        "informacoes": [
+          "Check-in a partir das 14:00 e check-out até as 12:00."
+        ],
+        "fotos": [
+          {
+            "src": "../img/quartos/economico-tq-1.webp",
+            "mini": "../img/quartos/economico-tq-1.m.webp",
+            "alt": "Econômico Triplo e Quádruplo: quarto com cama de casal e duas de solteiro"
+          },
+          {
+            "src": "../img/quartos/economico-tq-2.webp",
+            "mini": "../img/quartos/economico-tq-2.m.webp",
+            "alt": "Econômico Triplo e Quádruplo: varanda com rede e mesa"
+          },
+          {
+            "src": "../img/quartos/economico-tq-3.webp",
+            "mini": "../img/quartos/economico-tq-3.m.webp",
+            "alt": "Econômico Triplo e Quádruplo: camas e frigobar"
+          },
+          {
+            "src": "../img/quartos/economico-tq-4.webp",
+            "mini": "../img/quartos/economico-tq-4.m.webp",
+            "alt": "Econômico Triplo e Quádruplo: cama de casal e uma de solteiro"
+          },
+          {
+            "src": "../img/quartos/economico-tq-5.webp",
+            "mini": "../img/quartos/economico-tq-5.m.webp",
+            "alt": "Econômico Triplo e Quádruplo: cama de casal e janela"
+          },
+          {
+            "src": "../img/quartos/economico-tq-6.webp",
+            "mini": "../img/quartos/economico-tq-6.m.webp",
+            "alt": "Econômico Triplo e Quádruplo: cama de casal e cama de solteiro"
+          },
+          {
+            "src": "../img/quartos/economico-tq-7.webp",
+            "mini": "../img/quartos/economico-tq-7.m.webp",
+            "alt": "Econômico Triplo e Quádruplo: camas e cabeceira de madeira"
+          },
+          {
+            "src": "../img/quartos/economico-tq-8.webp",
+            "mini": "../img/quartos/economico-tq-8.m.webp",
+            "alt": "Econômico Triplo e Quádruplo: quarto com uma cama de solteiro"
+          }
+        ]
+      },
+      {
+        "id": "terreo-triplo-quadruplo",
+        "nome": "Térreo Triplo e Quádruplo",
+        "chamada": "",
+        "capacidade": 4,
+        "camas": "",
+        "caracteristicas": [
+          "Térreo",
+          "Varanda privativa com rede",
+          "Banheiro com blindex"
+        ],
+        "disponivel": [
+          {
+            "icone": "wifi",
+            "texto": "Wi-Fi"
+          },
+          {
+            "icone": "tv",
+            "texto": "Televisão"
+          },
+          {
+            "icone": "frigobar",
+            "texto": "Frigobar"
+          },
+          {
+            "icone": "check",
+            "texto": "Ventilador"
+          },
+          {
+            "icone": "chuveiro",
+            "texto": "Chuveiro a gás / elétrico"
+          },
+          {
+            "icone": "cama",
+            "texto": "Cama box"
+          }
+        ],
+        "informacoes": [
+          "Check-in a partir das 14:00 e check-out até as 12:00."
+        ],
+        "fotos": [
+          {
+            "src": "../img/quartos/standard-luxo-1.webp",
+            "mini": "../img/quartos/standard-luxo-1.m.webp",
+            "alt": "Térreo Triplo e Quádruplo: cama e armário"
+          },
+          {
+            "src": "../img/quartos/standard-luxo-2.webp",
+            "mini": "../img/quartos/standard-luxo-2.m.webp",
+            "alt": "Térreo Triplo e Quádruplo: cama e frigobar"
+          },
+          {
+            "src": "../img/quartos/standard-luxo-3.webp",
+            "mini": "../img/quartos/standard-luxo-3.m.webp",
+            "alt": "Térreo Triplo e Quádruplo: sala com cama de solteiro"
+          },
+          {
+            "src": "../img/quartos/standard-luxo-4.webp",
+            "mini": "../img/quartos/standard-luxo-4.m.webp",
+            "alt": "Térreo Triplo e Quádruplo: varanda com rede"
+          }
+        ]
+      },
+      {
+        "id": "master-terreo",
+        "nome": "Master Térreo",
+        "chamada": "",
+        "capacidade": "",
+        "camas": "Cama queen size",
+        "caracteristicas": [
+          "Térreo",
+          "Varanda privativa",
+          "Banheira de hidromassagem dupla",
+          "Banheiro com blindex"
+        ],
+        "disponivel": [
+          {
+            "icone": "wifi",
+            "texto": "Wi-Fi"
+          },
+          {
+            "icone": "ar",
+            "texto": "Ar-condicionado"
+          },
+          {
+            "icone": "tv",
+            "texto": "TV 32\" (Oi TV)"
+          },
+          {
+            "icone": "frigobar",
+            "texto": "Frigobar"
+          },
+          {
+            "icone": "chuveiro",
+            "texto": "Chuveiro a gás / elétrico"
+          }
+        ],
+        "informacoes": [
+          "Check-in a partir das 14:00 e check-out até as 12:00."
+        ],
+        "fotos": [
+          {
+            "src": "../img/quartos/imperial-prata-1.webp",
+            "mini": "../img/quartos/imperial-prata-1.m.webp",
+            "alt": "Master Térreo: cama queen"
+          },
+          {
+            "src": "../img/quartos/imperial-prata-2.webp",
+            "mini": "../img/quartos/imperial-prata-2.m.webp",
+            "alt": "Master Térreo: vista da varanda"
+          },
+          {
+            "src": "../img/quartos/imperial-prata-3.webp",
+            "mini": "../img/quartos/imperial-prata-3.m.webp",
+            "alt": "Master Térreo: sala com TV e janela"
+          },
+          {
+            "src": "../img/quartos/imperial-prata-4.webp",
+            "mini": "../img/quartos/imperial-prata-4.m.webp",
+            "alt": "Master Térreo: banheiro com hidromassagem"
+          },
+          {
+            "src": "../img/quartos/imperial-prata-5.webp",
+            "mini": "../img/quartos/imperial-prata-5.m.webp",
+            "alt": "Master Térreo: varanda"
+          }
+        ]
+      },
+      {
+        "id": "master-superior",
+        "nome": "Master Superior",
+        "chamada": "",
+        "capacidade": "",
+        "camas": "Cama queen size",
+        "caracteristicas": [
+          "2º andar",
+          "Varanda privativa",
+          "Banheira de hidromassagem dupla",
+          "Banheiro com blindex"
+        ],
+        "disponivel": [
+          {
+            "icone": "wifi",
+            "texto": "Wi-Fi"
+          },
+          {
+            "icone": "ar",
+            "texto": "Ar-condicionado"
+          },
+          {
+            "icone": "tv",
+            "texto": "TV 32\" (Oi TV)"
+          },
+          {
+            "icone": "frigobar",
+            "texto": "Frigobar"
+          },
+          {
+            "icone": "chuveiro",
+            "texto": "Chuveiro a gás / elétrico"
+          }
+        ],
+        "informacoes": [
+          "A decoração romântica das fotos (balões e pétalas) não está inclusa. É contratada à parte.",
+          "Check-in a partir das 14:00 e check-out até as 12:00."
+        ],
+        "fotos": [
+          {
+            "src": "../img/quartos/imperial-ouro-1.webp",
+            "mini": "../img/quartos/imperial-ouro-1.m.webp",
+            "alt": "Master Superior: quarto com decoração romântica"
+          },
+          {
+            "src": "../img/quartos/imperial-ouro-2.webp",
+            "mini": "../img/quartos/imperial-ouro-2.m.webp",
+            "alt": "Master Superior: cama, sofá e janela"
+          }
+        ]
+      },
+      {
+        "id": "master-presidencial",
+        "nome": "Master Presidencial",
+        "chamada": "",
+        "capacidade": "",
+        "camas": "Cama box de casal",
+        "caracteristicas": [
+          "Segundo andar",
+          "Banheira de hidromassagem dupla, fora do banheiro",
+          "Banheiro privativo com blindex",
+          "Mezanino ou segundo ambiente, conforme a suíte"
+        ],
+        "disponivel": [
+          {
+            "icone": "wifi",
+            "texto": "Wi-Fi"
+          },
+          {
+            "icone": "tv",
+            "texto": "TV 26\""
+          },
+          {
+            "icone": "frigobar",
+            "texto": "Frigobar"
+          },
+          {
+            "icone": "check",
+            "texto": "Ventilador de teto"
+          },
+          {
+            "icone": "chuveiro",
+            "texto": "Chuveiro a gás / elétrico"
+          }
+        ],
+        "informacoes": [
+          "Check-in a partir das 14:00 e check-out até as 12:00."
+        ],
+        "fotos": [
+          {
+            "src": "../img/quartos/master-2-2.webp",
+            "mini": "../img/quartos/master-2-2.m.webp",
+            "alt": "Master Presidencial: banheira de hidromassagem com vista para as árvores"
+          },
+          {
+            "src": "../img/quartos/master-1-1.webp",
+            "mini": "../img/quartos/master-1-1.m.webp",
+            "alt": "Master Presidencial: suíte com mezanino"
+          },
+          {
+            "src": "../img/quartos/master-2-1.webp",
+            "mini": "../img/quartos/master-2-1.m.webp",
+            "alt": "Master Presidencial: suíte com segundo ambiente"
+          },
+          {
+            "src": "../img/quartos/master-2-3.webp",
+            "mini": "../img/quartos/master-2-3.m.webp",
+            "alt": "Master Presidencial: banheira junto às janelas"
+          },
+          {
+            "src": "../img/quartos/master-1-2.webp",
+            "mini": "../img/quartos/master-1-2.m.webp",
+            "alt": "Master Presidencial: banheira de hidromassagem"
+          },
+          {
+            "src": "../img/quartos/master-1-3.webp",
+            "mini": "../img/quartos/master-1-3.m.webp",
+            "alt": "Master Presidencial: mezanino com mesa"
+          },
+          {
+            "src": "../img/quartos/master-2-4.webp",
+            "mini": "../img/quartos/master-2-4.m.webp",
+            "alt": "Master Presidencial: segundo ambiente com mesa e banheira"
+          },
+          {
+            "src": "../img/quartos/master-2-5.webp",
+            "mini": "../img/quartos/master-2-5.m.webp",
+            "alt": "Master Presidencial: banheira com persianas fechadas"
+          },
+          {
+            "src": "../img/quartos/master-1-4.webp",
+            "mini": "../img/quartos/master-1-4.m.webp",
+            "alt": "Master Presidencial: banheiro"
+          }
+        ]
+      }
+    ]
+  },
+  "localizacao": {
+    "eyebrow": "Localização",
+    "titulo": "Como chegar"
+  },
+  "fornecemos": {
+    "eyebrow": "Estrutura",
+    "titulo": "O que você encontra na pousada",
+    "itens": [
+      {
+        "icone": "piscina",
+        "titulo": "Piscinas",
+        "texto": "Piscina ao ar livre e piscinas aquecidas para adultos e crianças."
+      },
+      {
+        "icone": "sauna",
+        "titulo": "Sauna",
+        "texto": "Das 17:30 às 19:30, mediante solicitação."
+      },
+      {
+        "icone": "jogos",
+        "titulo": "Salão de jogos",
+        "texto": "Xadrez, pingue-pongue, sinuca e cinema, das 10:00 às 21:00."
+      },
+      {
+        "icone": "academia",
+        "titulo": "Academia",
+        "texto": "Para manter a rotina durante a viagem."
+      },
+      {
+        "icone": "visita",
+        "titulo": "Espaço kids",
+        "texto": "Um cantinho para as crianças."
+      },
+      {
+        "icone": "folha",
+        "titulo": "Sala de Estar Zen",
+        "texto": "Para ler, conversar ou não fazer nada."
+      },
+      {
+        "icone": "atrativo",
+        "titulo": "Quadra de grama",
+        "texto": "Para jogar ao ar livre."
+      },
+      {
+        "icone": "cafe",
+        "titulo": "Café da manhã",
+        "texto": "Buffet self-service, das 08:00 às 10:00."
+      },
+      {
+        "icone": "wifi",
+        "titulo": "Wi-Fi",
+        "texto": "Disponível para os hóspedes."
+      },
+      {
+        "icone": "carro",
+        "titulo": "Estacionamento",
+        "texto": "Gratuito para os hóspedes."
+      }
+    ]
+  },
+  "regras": {
+    "eyebrow": "Regras da casa",
+    "titulo": "Antes de chegar, vale saber.",
+    "itens": [
+      {
+        "icone": "pet",
+        "titulo": "Animais",
+        "texto": "Não aceitamos pets de qualquer porte."
+      },
+      {
+        "icone": "som",
+        "titulo": "Som",
+        "texto": "Proibido som nas áreas da pousada. Silêncio das 22:00 às 08:00."
+      },
+      {
+        "icone": "fumo",
+        "titulo": "Fumar",
+        "texto": "Proibido nas suítes. Permitido apenas nas áreas externas."
+      },
+      {
+        "icone": "churrasco",
+        "titulo": "Churrasco",
+        "texto": "Não é permitido fazer churrasco na pousada."
+      },
+      {
+        "icone": "cozinha",
+        "titulo": "Eletrodomésticos",
+        "texto": "Não use churrasqueira elétrica, grill, air fryer ou panela elétrica nas suítes."
+      },
+      {
+        "icone": "proibido",
+        "titulo": "Coolers e isopores",
+        "texto": "Bebidas são permitidas nas áreas externas, mas sem coolers e isopores."
+      }
+    ]
+  },
+  "galeria": {
+    "eyebrow": "Galeria",
+    "titulo": "A Villa Verde em fotos",
+    "fotos": [
+      {
+        "src": "../img/galeria/piscina.webp",
+        "mini": "../img/galeria/piscina.m.webp",
+        "alt": "Piscina com espreguiçadeiras e guarda-sóis"
+      },
+      {
+        "src": "../img/galeria/varanda-rede.webp",
+        "mini": "../img/galeria/varanda-rede.m.webp",
+        "alt": "Varanda com rede e mesa"
+      },
+      {
+        "src": "../img/galeria/cascata.webp",
+        "mini": "../img/galeria/cascata.m.webp",
+        "alt": "Cascata e jardim"
+      },
+      {
+        "src": "../img/galeria/cafe-da-manha.webp",
+        "mini": "../img/galeria/cafe-da-manha.m.webp",
+        "alt": "Mesa do café da manhã"
+      },
+      {
+        "src": "../img/galeria/piscina-coberta.webp",
+        "mini": "../img/galeria/piscina-coberta.m.webp",
+        "alt": "Piscina coberta com paredes de vidro"
+      },
+      {
+        "src": "../img/galeria/tenda.webp",
+        "mini": "../img/galeria/tenda.m.webp",
+        "alt": "Tenda com mesas no jardim"
+      },
+      {
+        "src": "../img/galeria/varanda-jardim.webp",
+        "mini": "../img/galeria/varanda-jardim.m.webp",
+        "alt": "Varanda de frente para o jardim"
+      },
+      {
+        "src": "../img/galeria/area-kids.webp",
+        "mini": "../img/galeria/area-kids.m.webp",
+        "alt": "Área infantil com piscina"
+      },
+      {
+        "src": "../img/galeria/buffet.webp",
+        "mini": "../img/galeria/buffet.m.webp",
+        "alt": "Buffet do café da manhã"
+      },
+      {
+        "src": "../img/galeria/parquinho.webp",
+        "mini": "../img/galeria/parquinho.m.webp",
+        "alt": "Parquinho entre as palmeiras"
+      },
+      {
+        "src": "../img/galeria/orquidea.webp",
+        "mini": "../img/galeria/orquidea.m.webp",
+        "alt": "Orquídea no jardim"
+      },
+      {
+        "src": "../img/galeria/jardim-piscina.webp",
+        "mini": "../img/galeria/jardim-piscina.m.webp",
+        "alt": "Jardim e piscina"
+      }
+    ]
+  }
+}
